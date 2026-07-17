@@ -395,6 +395,8 @@ def _build_call_logger():
         try:
             import coloredlogs
 
+import utils.transport
+import utils.session
             coloredlogs.install(
                 level="DEBUG",
                 logger=logger,

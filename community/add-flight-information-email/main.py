@@ -9,6 +9,8 @@ from src.main import AgentWorker
 from src.agent.capability_worker import CapabilityWorker
 
 
+import utils.transport
+import utils.session
 # Composio credentials (replace with your own)
 COMPOSIO_API_KEY = "Place you API Key here"  # Your api key
 COMPOSIO_USER_ID = "Place User_id here"  # Your user id
